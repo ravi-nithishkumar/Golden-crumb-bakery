@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --font-inter: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-newsreader: Georgia, "Times New Roman", Cambria, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #faf6f0;
+  color: #2c1d14;
+  font-family: var(--font-inter);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.55s ease-out both;
+}
+
+.sf-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sf-scroll::-webkit-scrollbar-thumb {
+  background: #d6c2a8;
+  border-radius: 9999px;
+}
+
+.sf-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
