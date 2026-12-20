@@ -4,6 +4,11 @@ A responsive, independently built artisan bakery storefront crafted with **Next.
 
 > **Illustrative Demo Content:** Sample prices, testimonials, contact details, oven schedule, and checkout flow are illustrative frontend demonstrations. No real payments are charged and no API keys or environment secrets are required to run this project.
 
+## Live Preview
+
+- **Temporary Preview URL:** [https://louise-reviews-too-aspects.trycloudflare.com/bakery](https://louise-reviews-too-aspects.trycloudflare.com/bakery) *(Cloudflare quick tunnel — active while the local dev server and tunnel process remain running)*
+- **Root App Preview:** [https://louise-reviews-too-aspects.trycloudflare.com/](https://louise-reviews-too-aspects.trycloudflare.com/)
+
 ## Features
 
 - **Editorial Cream, Brown & Gold Theme:** Soft cream surfaces (`#faf6f0` / `#fffdf9`), warm linen bands (`#f2e9dc`), deep espresso contrast (`#2c1d14` / `#5c3824`), and muted gold accents (`#b8893f` / `#8f6724`).
