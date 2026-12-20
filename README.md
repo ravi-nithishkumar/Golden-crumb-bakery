@@ -7,7 +7,6 @@ A responsive, independently built artisan bakery storefront crafted with **Next.
 ## Live Preview
 
 - **Temporary Preview URL:** [https://louise-reviews-too-aspects.trycloudflare.com/bakery](https://louise-reviews-too-aspects.trycloudflare.com/bakery) *(Cloudflare quick tunnel — active while the local dev server and tunnel process remain running)*
-- **Root App Preview:** [https://louise-reviews-too-aspects.trycloudflare.com/](https://louise-reviews-too-aspects.trycloudflare.com/)
 
 ## Features
 
